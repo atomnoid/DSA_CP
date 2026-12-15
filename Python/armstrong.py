@@ -12,16 +12,39 @@
 # else:
 #     print("the number is not palindrome")
 
+# n = int(input("enter your number"))
+# num = n
+# nod = len(str(num))
+# result = 0
+
+# while num>0:
+#     fd = num%10
+#     result = result + (fd**nod)
+#     num = num//10
+# if result == n:
+#     print("Your number is armstrong")
+# else:
+#     print("your number is not armstrong")
+
+
+
+
+
+
+
+
+
+
 n = int(input("enter your number"))
 num = n
 nod = len(str(num))
 result = 0
 
-while num>0:
+while num > 0:
     fd = num%10
     result = result + (fd**nod)
     num = num//10
 if result == n:
-    print("Your number is armstrong")
+    print("your number is armstrong")
 else:
-    print("your number is not armstrong")
+    print("it is not")
