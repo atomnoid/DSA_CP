@@ -13,3 +13,4 @@ num1 = n
 def countDigits(num1):
     return int(log10(num1)+1)
 print(countDigits)
+
