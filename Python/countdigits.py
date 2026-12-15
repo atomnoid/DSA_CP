@@ -15,3 +15,9 @@ while divisor > 0:
     divisor = divisor//10
     print(first_digit)
 
+n1 = 7897
+num1 = n1
+while num1>0:
+     firstdigit = num1%10
+     num1 =num1//10
+     print(firstdigit)
