@@ -35,16 +35,40 @@
 
 
 
-n = int(input("enter your number"))
-num = n
-nod = len(str(num))
-result = 0
+# n = int(input("enter your number"))
+# num = n
+# nod = len(str(num))
+# result = 0
 
-while num > 0:
-    fd = num%10
-    result = result + (fd**nod)
-    num = num//10
-if result == n:
-    print("your number is armstrong")
-else:
-    print("it is not")
+# while num > 0:
+#     fd = num%10
+#     result = result + (fd**nod)
+#     num = num//10
+# if result == n:
+#     print("your number is armstrong")
+# else:
+#     print("it is not")
+
+
+
+
+# n = int(input("enter your number"))
+# num = n
+# nod = len(str(num))
+# result = 0
+
+# while num>0:
+#     fd = num%10
+#     result = result + (fd**nod)
+#     num = num//10
+# if result==n:
+#     print("your num is armstrong")
+# else:
+#     print("it is not")
+
+
+
+
+
+
+
